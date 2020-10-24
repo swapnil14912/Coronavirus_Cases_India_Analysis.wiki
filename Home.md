@@ -1,1 +1,1 @@
-![](https://github.com/swapnil14912/Coronavirus_Cases_India_Analysis/tree/main/Data_Analysis_Images/TotalRiseInCases)
+![](https://github.com/swapnil14912/Coronavirus_Cases_India_Analysis/tree/main/Data_Analysis_Images/TotalRiseInCases.png)
